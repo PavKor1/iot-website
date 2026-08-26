@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>IoT Cyber Attacks | IoT Security Hub</title>
+    <link rel="stylesheet"
+          href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">
+        <span class="logo-icon">
+            ⚠️
+        </span>
+        <span>
+            <span class="logo-blue">IoT</span>
+            Security Hub
+        </span>
+    </div>
+    <ul>
+        <li>
+            <a href="index.html">
+                Home
+            </a>
+        </li>
+        <li>
+            <a href="about-iot.html">
+                About IoT
+            </a>
+        </li>
+        <li>
+            <a href="iot-security.html">
+                Security
+            </a>
+        </li>
+        <li>
+            <a class="active"
+               href="cyber-attacks.html">
+                Cyber Attacks
+            </a>
+        </li>
+        <li>
+            <a href="privacy.html">
+                Privacy
+            </a>
+        </li>
+        <li>
+            <a href="energy-efficiency.html">
+                Energy
+            </a>
+        </li>
+        <li>
+            <a href="uk-psti.html">
+                UK PSTI
+            </a>
+        </li>
+        <li>
+            <a href="secure-check.html">
+                Assessment
+            </a>
+        </li>
+    </ul>
+</nav>
+<main class="attack-page">
+<section class="attack-hero">
+    <div>
+        <span class="attack-eyebrow">
+            IOT THREAT AWARENESS
+        </span>
+        <h1>
+            Understand
+            <span>IoT Cyber Attacks</span>
+        </h1>
+        <p>
+            Connected devices can be targeted in different
+            ways. Understanding common attack types can help
+            users recognise warning signs and make better
+            security decisions.
+        </p>
+        <div class="hero-buttons">
+            <a href="#attack-library"
+               class="attack-primary-button">
+                Explore Attacks
+            </a>
+            <a href="#attack-quiz"
+               class="attack-secondary-button">
+                Test Your Knowledge
+            </a>
+        </div>
+    </div>
+    <div class="attack-warning-visual">
+        <div class="warning-circle">
+            <span>
+                !
+            </span>
+        </div>
+    </div>
+</section>
+<section class="attack-section"
+         id="attack-library">
+    <div class="section-heading">
+        <span>
+            THREAT LIBRARY
+        </span>
+        <h2>
+            Common IoT Cyber Attacks
+        </h2>
+        <p>
+            Select an attack to understand what it means,
+            how it can affect users and what defensive
+            practices can reduce risk.
+        </p>
+    </div>
+    <div class="attack-grid">
+        <button class="attack-card active"
+                onclick="showAttack('password', this)">
+            <div class="attack-card-icon">
+                🔑
+            </div>
+            <h3>
+                Password Attacks
+            </h3>
+            <p>
+                Weak or reused credentials can make
+                accounts easier to compromise.
+            </p>
+            <span>
+                Learn more →
+            </span>
+        </button>
+        <button class="attack-card"
+                onclick="showAttack('malware', this)">
+            <div class="attack-card-icon">
+                🦠
+            </div>
+            <h3>
+                Malware
+            </h3>
+            <p>
+                Malicious software can affect vulnerable
+                connected devices.
+            </p>
+            <span>
+                Learn more →
+            </span>
+        </button>
+        <button class="attack-card"
+                onclick="showAttack('botnet', this)">
+            <div class="attack-card-icon">
+                🤖
+            </div>
+            <h3>
+                Botnets
+            </h3>
+            <p>
+                Compromised devices can become part of
+                larger networks controlled by attackers.
+            </p>
+            <span>
+                Learn more →
+            </span>
+        </button>
+        <button class="attack-card"
+                onclick="showAttack('dos', this)">
+            <div class="attack-card-icon">
+                🌐
+            </div>
+            <h3>
+                Denial of Service
+            </h3>
+            <p>
+                Services can become unavailable when
+                systems are overwhelmed.
+            </p>
+            <span>
+                Learn more →
+            </span>
+        </button>
+        <button class="attack-card"
+                onclick="showAttack('phishing', this)">
+            <div class="attack-card-icon">
+                🎣
+            </div>
+            <h3>
+                Phishing
+            </h3>
+            <p>
+                Attackers may attempt to trick users into
+                revealing credentials or information.
+            </p>
+            <span>
+                Learn more →
+            </span>
+        </button>
+        <button class="attack-card"
+                onclick="showAttack('privacy', this)">
+            <div class="attack-card-icon">
+                👁️
+            </div>
+            <h3>
+                Privacy Attacks
+            </h3>
+            <p>
+                Poorly secured devices can expose personal
+                information or activity data.
+            </p>
+            <span>
+                Learn more →
+            </span>
+        </button>
+    </div>
+    <div class="attack-detail-panel">
+        <div class="attack-detail-icon"
+             id="attackDetailIcon">
+            🔑
+        </div>
+        <div>
+            <span class="attack-detail-label">
+                ATTACK TYPE
+            </span>
+            <h3 id="attackDetailTitle">
+                Password Attacks
+            </h3>
+            <p id="attackDetailDescription">
+                Weak, reused or unchanged credentials can
+                increase the likelihood of unauthorised
+                access to an IoT account or device.
+            </p>
+            <div class="attack-detail-columns">
+                <div>
+                    <strong>
+                        ⚠️ What can happen?
+                    </strong>
+                    <p id="attackImpact">
+                        An attacker may gain access to an
+                        account or device and potentially
+                        access information or functionality.
+                    </p>
+                </div>
+                <div>
+                    <strong>
+                        🛡️ How can users reduce risk?
+                    </strong>
+
+                    <p id="attackProtection">
+                        Use strong unique credentials, change
+                        default passwords where appropriate
+                        and enable MFA when available.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="attack-section">
+    <div class="section-heading">
+        <span>
+            UNDERSTANDING THE PROCESS
+        </span>
+        <h2>
+            How Can an IoT Attack Affect a User?
+        </h2>
+        <p>
+            Cyber attacks can involve several stages. The
+            simplified model below is designed for awareness
+            rather than technical attack instructions.
+        </p>
+    </div>
+    <div class="attack-journey">
+        <div class="journey-step">
+            <div class="journey-number">
+                01
+            </div>
+            <h3>
+                Exposure
+            </h3>
+            <p>
+                A device, account or service may have a
+                weakness or be exposed to a threat.
+            </p>
+        </div>
+        <div class="journey-arrow">
+            →
+        </div>
+        <div class="journey-step">
+            <div class="journey-number">
+                02
+            </div>
+            <h3>
+                Compromise
+            </h3>
+            <p>
+                An attacker may gain unauthorised access
+                through a vulnerability or compromised account.
+            </p>
+        </div>
+        <div class="journey-arrow">
+            →
+        </div>
+        <div class="journey-step">
+            <div class="journey-number">
+                03
+            </div>
+            <h3>
+                Impact
+            </h3>
+            <p>
+                The result may involve disruption, data
+                exposure, privacy problems or misuse.
+            </p>
+        </div>
+        <div class="journey-arrow">
+            →
+        </div>
+        <div class="journey-step">
+            <div class="journey-number">
+                04
+            </div>
+            <h3>
+                Response
+            </h3>
+            <p>
+                Users can secure accounts, update devices,
+                disconnect affected equipment and seek help.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="warning-signs-section">
+    <div class="section-heading">
+        <span>
+            USER AWARENESS
+        </span>
+        <h2>
+            🚨 Warning Signs to Look For
+        </h2>
+        <p>
+            Unusual behaviour does not always mean that an
+            attack has occurred, but it can be a reason to
+            investigate further.
+        </p>
+    </div>
+    <div class="warning-signs-grid">
+        <div class="warning-sign">
+            <span>
+                🔐
+            </span>
+            <h3>
+                Unexpected Login
+            </h3>
+            <p>
+                You receive an alert about account access
+                that you do not recognise.
+            </p>
+        </div>
+        <div class="warning-sign">
+            <span>
+                📱
+            </span>
+            <h3>
+                Unexpected Device Behaviour
+            </h3>
+            <p>
+                A connected device behaves differently
+                from its normal operation.
+            </p>
+        </div>
+        <div class="warning-sign">
+            <span>
+                📧
+            </span>
+            <h3>
+                Suspicious Messages
+            </h3>
+            <p>
+                You receive unexpected requests for
+                passwords, payments or sensitive information.
+            </p>
+        </div>
+        <div class="warning-sign">
+            <span>
+                🔄
+            </span>
+            <h3>
+                Unexpected Settings Changes
+            </h3>
+            <p>
+                Security, privacy or account settings
+                appear to have changed unexpectedly.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="response-section">
+    <div class="section-heading">
+        <span>
+            INCIDENT RESPONSE
+        </span>
+        <h2>
+            What Should You Do If Something Looks Wrong?
+        </h2>
+    </div>
+    <div class="response-grid">
+        <div class="response-card">
+            <strong>
+                01
+            </strong>
+            <h3>
+                Don't Panic
+            </h3>
+            <p>
+                Record what you have noticed and avoid
+                clicking suspicious links or messages.
+            </p>
+        </div>
+        <div class="response-card">
+            <strong>
+                02
+            </strong>
+            <h3>
+                Secure the Account
+            </h3>
+            <p>
+                Where appropriate, change affected
+                credentials and review account activity.
+            </p>
+        </div>
+        <div class="response-card">
+            <strong>
+                03
+            </strong>
+            <h3>
+                Check for Updates
+            </h3>
+            <p>
+                Check whether security updates are available
+                for the affected device.
+            </p>
+        </div>
+        <div class="response-card">
+            <strong>
+                04
+            </strong>
+            <h3>
+                Seek Trusted Help
+            </h3>
+            <p>
+                Use the manufacturer's support channels or
+                appropriate cybersecurity guidance.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="attack-quiz-section"
+         id="attack-quiz">
+    <div class="section-heading">
+        <span>
+            INTERACTIVE LEARNING
+        </span>
+        <h2>
+            🧠 Can You Recognise the Risk?
+        </h2>
+        <p>
+            Test your understanding of common IoT threats.
+        </p>
+    </div>
+    <div class="attack-quiz-card">
+        <span class="quiz-number">
+            QUESTION 1
+        </span>
+        <h3>
+            You receive a message asking you to confirm
+            your smart-home account password using a link.
+            What should you do?
+        </h3>
+        <div class="attack-quiz-options">
+            <button onclick="answerAttackQuiz(this, false)">
+                A. Click the link immediately
+            </button>
+            <button onclick="answerAttackQuiz(this, true)">
+                B. Avoid the link and verify the request
+                through a trusted channel
+            </button>
+            <button onclick="answerAttackQuiz(this, false)">
+                C. Send the password by reply
+            </button>
+            <button onclick="answerAttackQuiz(this, false)">
+                D. Forward the password to a friend
+            </button>
+        </div>
+        <div id="attackQuizFeedback"
+             class="attack-quiz-feedback">
+        </div>
+    </div>
+</section>
+<section class="attack-final">
+    <div>
+        <span>
+            BUILD AWARENESS
+        </span>
+        <h2>
+            Knowing the threat is the first step.        <p>
+            Understanding common attacks can help users
+            recognise suspicious behaviour and make more
+            informed security decisions.
+        </p>
+    </div>
+    <div class="attack-final-icon">
+        🛡️
+    </div>
+</main>
+<footer>
+    © 2026 IoT Security Hub
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

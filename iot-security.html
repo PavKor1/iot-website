@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>IoT Security | IoT Security Hub</title>
+    <link rel="stylesheet"
+          href="css/style.css">
+</head>
+<body>
+<nav>
+    <div class="logo">
+        <span class="logo-icon">🔐</span>
+        <span>
+            <span class="logo-blue">IoT</span>
+            Security Hub
+        </span>
+    </div>
+    <ul>
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+        <li>
+            <a href="about-iot.html">About IoT</a>
+        </li>
+        <li>
+            <a class="active"
+               href="iot-security.html">
+                Security
+            </a>
+        </li>
+        <li>
+            <a href="cyber-attacks.html">
+                Cyber Attacks
+            </a>
+        </li>
+        <li>
+            <a href="privacy.html">
+                Privacy
+            </a>
+        </li>
+        <li>
+            <a href="energy-efficiency.html">
+                Energy
+            </a>
+        </li>
+        <li>
+            <a href="uk-psti.html">
+                UK PSTI
+            </a>
+        </li>
+        <li>
+            <a href="secure-check.html">
+                Assessment
+            </a>
+        </li>
+    </ul>
+</nav>
+<main class="security-page">
+<section class="security-hero">
+    <div class="security-hero-content">
+        <span class="security-eyebrow">
+            IOT CYBERSECURITY AWARENESS
+        </span>
+        <h1>
+            Protect Your
+            <span>Connected Home</span>
+        </h1>
+        <p>
+            Smart devices provide convenience, automation
+            and monitoring. However, every connected device
+            can introduce security and privacy considerations.
+            Learn the practical steps that can help protect
+            your IoT devices.
+        </p>
+        <div class="hero-buttons">
+            <a href="#security-checklist"
+               class="security-primary-button">
+                🔐 Check My Security
+            </a>
+            <a href="#security-basics"
+               class="security-secondary-button">
+                Learn Security Basics
+            </a>
+        </div>
+    </div>
+    <div class="security-hero-visual">
+        <div class="security-shield">
+            <div class="shield-symbol">
+                🔐
+            </div>
+            <div class="shield-ring"></div>
+        </div>
+    </div>
+</section>
+<section class="security-section"
+         id="security-basics">
+    <div class="section-heading">
+        <span>
+            SECURITY FOUNDATIONS
+        </span>
+        <h2>
+            Six Simple IoT Security Principles
+        </h2>
+        <p>
+            Good IoT security does not require users to be
+            cybersecurity experts. Start with a few practical
+            security habits.
+        </p>
+    </div>
+    <div class="security-principles-grid">
+        <div class="security-principle-card">
+            <div class="security-principle-icon">
+                🔑
+            </div>
+            <h3>
+                Change Default Passwords
+            </h3>
+            <p>
+                Avoid keeping manufacturer-provided
+                default passwords where they can be changed.
+            </p>
+            <span class="security-level">
+                HIGH PRIORITY
+            </span>
+        </div>
+        <div class="security-principle-card">
+            <div class="security-principle-icon">
+                🔄
+            </div>
+            <h3>
+                Keep Devices Updated
+            </h3>
+            <p>
+                Apply available security updates and
+                understand how your devices receive them.
+            </p>
+            <span class="security-level">
+                HIGH PRIORITY
+            </span>
+        </div>
+        <div class="security-principle-card">
+            <div class="security-principle-icon">
+                🛡️
+            </div>
+            <h3>
+                Use Strong Authentication
+            </h3>
+            <p>
+                Where supported, use strong credentials and
+                multi-factor authentication.
+            </p>
+            <span class="security-level">
+                HIGH PRIORITY
+            </span>
+        </div>
+        <div class="security-principle-card">
+            <div class="security-principle-icon">
+                🔒
+            </div>
+            <h3>
+                Protect Your Privacy
+            </h3>
+            <p>
+                Review what information devices collect and
+                how services use or share it.
+            </p>
+            <span class="security-level">
+                IMPORTANT
+            </span>
+        </div>
+        <div class="security-principle-card">
+            <div class="security-principle-icon">
+                🌐
+            </div>
+            <h3>
+                Secure Your Network
+            </h3>
+            <p>
+                Use appropriate router security and avoid
+                exposing unnecessary services to the internet.
+            </p>
+            <span class="security-level">
+                IMPORTANT
+            </span>
+        </div>
+        <div class="security-principle-card">
+            <div class="security-principle-icon">
+                📱
+            </div>
+            <h3>
+                Review Device Settings
+            </h3>
+            <p>
+                Understand the security, privacy and access
+                settings available for your devices.
+            </p>
+            <span class="security-level">
+                IMPORTANT
+            </span>
+        </div>
+    </div>
+</section>
+<section class="security-section">
+    <div class="section-heading">
+        <span>
+            DEVICE SECURITY
+        </span>
+        <h2>
+            Protect Different Types of IoT Devices
+        </h2>
+        <p>
+            Security considerations can differ depending on
+            the type of connected device.
+        </p>
+    </div>
+    <div class="security-device-grid">
+        <button class="security-device-tab active"
+                onclick="showSecurityDevice('camera', this)">
+            📹
+            <span>
+                Cameras
+            </span>
+        </button>
+        <button class="security-device-tab"
+                onclick="showSecurityDevice('speaker', this)">
+            🔊
+            <span>
+                Speakers
+            </span>
+        </button>
+        <button class="security-device-tab"
+                onclick="showSecurityDevice('thermostat', this)">
+            🌡️
+            <span>
+                Thermostats
+            </span>
+        </button>
+        <button class="security-device-tab"
+                onclick="showSecurityDevice('lock', this)">
+            🔐
+            <span>
+                Smart Locks
+            </span>
+        </button>
+    </div>
+    <div class="security-device-information">
+        <div class="security-device-large-icon"
+             id="securityDeviceIcon">
+            📹
+        </div>
+        <div>
+            <span class="security-device-label">
+                DEVICE SECURITY
+            </span>
+            <h3 id="securityDeviceTitle">
+                Smart Security Cameras
+            </h3>
+            <p id="securityDeviceDescription">
+                Cameras can collect sensitive visual information.
+                Users should review account security, software
+                updates, access permissions and privacy settings.
+            </p>
+            <div class="security-device-actions">
+                <div>
+                    <strong>🔐 Security</strong>
+                    <span id="securityDeviceSecurity">
+                        Use strong authentication and keep the
+                        device software updated.
+                    </span>
+                </div>
+                <div>
+                    <strong>🔒 Privacy</strong>
+                    <span id="securityDevicePrivacy">
+                        Review recording, storage and access settings.
+                    </span>
+                </div>
+                <div>
+                    <strong>⚡ Energy</strong>
+                    <span id="securityDeviceEnergy">
+                        Consider recording schedules and unnecessary
+                        continuous operation.
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+<section class="security-threat-section">
+    <div class="section-heading">
+        <span>
+            UNDERSTAND YOUR RISK
+        </span>
+        <h2>
+            How Secure Is Your IoT Setup?
+        </h2>
+        <p>
+            Answer the questions below to create a simple
+            awareness indicator. This is an educational tool,
+            not a professional security audit.
+        </p>
+    </div>
+    <div class="security-self-check">
+        <div class="self-check-question">
+            <h3>
+                1. Have you changed default passwords?
+            </h3>
+            <label>
+                <input type="radio"
+                       name="securityQ1"
+                       value="yes">
+                Yes
+            </label>
+            <label>
+                <input type="radio"
+                       name="securityQ1"
+                       value="no">
+                No / Not sure
+            </label>
+        </div>
+        <div class="self-check-question">
+            <h3>
+                2. Do you regularly check for device updates?
+            </h3>
+            <label>
+                <input type="radio"
+                       name="securityQ2"
+                       value="yes">
+                Yes
+            </label>
+            <label>
+                <input type="radio"
+                       name="securityQ2"
+                       value="no">
+                No / Not sure
+            </label>
+        </div>
+        <div class="self-check-question">
+            <h3>
+                3. Do you use MFA where available?
+            </h3>
+            <label>
+                <input type="radio"
+                       name="securityQ3"
+                       value="yes">
+                Yes
+            </label>
+            <label>
+                <input type="radio"
+                       name="securityQ3"
+                       value="no">
+                No / Not sure
+            </label>
+        </div>
+        <div class="self-check-question">
+            <h3>
+                4. Do you review device privacy settings?
+            </h3>
+            <label>
+                <input type="radio"
+                       name="securityQ4"
+                       value="yes">
+                Yes
+            </label>
+            <label>
+                <input type="radio"
+                       name="securityQ4"
+                       value="no">
+                No / Not sure
+            </label>
+        </div>
+        <button class="calculate-security-button"
+                onclick="calculateSecurityAwareness()">
+            Calculate My Awareness Score
+        </button>
+        <div class="security-awareness-result">
+            <span>
+                YOUR SECURITY AWARENESS
+            </span>
+            <strong id="securityAwarenessScore">
+                --
+            </strong>
+            <p id="securityAwarenessMessage">
+                Complete the questions above.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="security-section"
+         id="security-checklist">
+    <div class="section-heading">
+        <span>
+            PRACTICAL SECURITY
+        </span>
+        <h2>
+            My IoT Security Checklist
+        </h2>
+        <p>
+            Select the security practices you already follow.
+        </p>
+    </div>
+    <div class="security-checklist-layout">
+        <div class="security-checklist-list">
+            <label class="security-check-item">
+                <input type="checkbox"
+                       class="security-check">
+                <span class="security-check-box">
+                    ✓
+                </span>
+                <span>
+                    I have changed default passwords.
+                </span>
+            </label>
+            <label class="security-check-item">
+                <input type="checkbox"
+                       class="security-check">
+                <span class="security-check-box">
+                    ✓
+                </span>
+                <span>
+                    I use unique passwords for important accounts.
+                </span>
+            </label>
+            <label class="security-check-item">
+                <input type="checkbox"
+                       class="security-check">
+                <span class="security-check-box">
+                    ✓
+                </span>
+                <span>
+                    I keep my IoT devices updated.
+                </span>
+            </label>
+            <label class="security-check-item">
+                <input type="checkbox"
+                       class="security-check">
+                <span class="security-check-box">
+                    ✓
+                </span>
+                <span>
+                    I use MFA where it is available.
+                </span>
+            </label>
+            <label class="security-check-item">
+                <input type="checkbox"
+                       class="security-check">
+
+                <span class="security-check-box">
+                    ✓
+                </span>
+                <span>
+                    I review privacy and permissions.
+                </span>
+            </label>
+            <label class="security-check-item">
+                <input type="checkbox"
+                       class="security-check">
+
+                <span class="security-check-box">
+                    ✓
+                </span>
+                <span>
+                    I know how to report a device vulnerability.
+                </span>
+            </label>
+        </div>
+        <div class="security-score-card">
+            <span>
+                SECURITY HABIT SCORE
+            </span>
+            <strong id="securityChecklistScore">
+                0%
+            </strong>
+            <div class="security-score-bar">
+                <div id="securityChecklistBar"></div>
+            </div>
+            <p id="securityChecklistMessage">
+
+                Start checking the practices
+                you already follow.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="security-message">
+    <div>
+        <span>
+            REMEMBER
+        </span>
+        <h2>
+            Security is a continuous process.
+        </h2>
+        <p>
+
+            Securing an IoT device is not a one-time action.
+            Users should continue to review updates, passwords,
+            authentication, privacy settings and device behaviour.
+
+        </p>
+    </div>
+    <div class="security-message-icon">
+        🛡️
+    </div>
+</section>
+</main>
+<footer>
+
+    © 2026 IoT Security Hub
+
+</footer>
+<script src="js/main.js"></script>
+
+</body>
+</html>
